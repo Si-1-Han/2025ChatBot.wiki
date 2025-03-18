@@ -16,7 +16,6 @@
 ## 사용 언어 :traffic_light:
 
 * Python
-* BeautifulSoup (웹 크롤링 라이브러리)
 * Html, Css
 
 ---
