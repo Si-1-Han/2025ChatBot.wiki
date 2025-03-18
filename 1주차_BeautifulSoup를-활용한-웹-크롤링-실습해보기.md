@@ -1,3 +1,7 @@
+
+작성자 : [한시원](https://github.com/Si-1-Han)
+
+---
 [BeautifulSoup 개발자의 설명서](https://www.crummy.com/software/BeautifulSoup/bs4/doc.ko/)
 
 ## BeautifulSoup 가져오기
