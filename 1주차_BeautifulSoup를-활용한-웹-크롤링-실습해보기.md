@@ -30,9 +30,31 @@ Python > Scripts 폴더로 이동한 후 해당 위치에서 cmd를 열어준다
 
 `from bs4 import BeautifulSoup`
 
+---
+
 ## BeautifulSoup를 활용한 가벼운 웹 크롤링
 
+[웹 크롤링 관련 인프런 강의](https://www.inflearn.com/course/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%ED%81%AC%EB%A1%A4%EB%A7%81-%EA%B8%B0%EC%B4%88/dashboard)
 
+해당 실습은 위의 강의를 기반으로 진행해 보았다.
 
+위에서 설치한 라이브러리를 활용하여 예제 사이트를 크롤링 해 보았다.
 
+```Python
+
+import requests
+from bs4 import BeautifulSoup
+
+response = requests.get("https://startcoding.pythonanywhere.com/basic")
+html = response.text
+soup = BeautifulSoup(html, 'html.parser')
+items = soup.select(".product")
+for item in items:
+    category = item.select_one(".product-category").text
+    name = item.select_one(".product-name").text
+    link = item.select_one(".product-name > a").attrs['href']
+    price = item.select_one(".product-price").text.split('원')[0].replace(',', '')
+    print(category, name, link, price)
+
+```
 
