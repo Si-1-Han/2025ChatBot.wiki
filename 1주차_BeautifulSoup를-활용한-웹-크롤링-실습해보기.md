@@ -10,17 +10,17 @@
 
 cmd에서 py를 입력하여 파이썬 페이지로 이동한 후, 
 
-import sys
+`import sys`
 
-sys.executable
+`sys.executable`
 
-를 입력하면 Python이 설치된 위치를 출력해 준다. 
+를 입력하면 Python이 설치된 위치를 출력해 준다.
 
 Python > Scripts 폴더로 이동한 후 해당 위치에서 cmd를 열어준다.
 
 해당 cmd에서 
 
-pip install beautifulsoup4 
+`pip install beautifulsoup4`
 
 를 입력하면 라이브러리가 설치된다.
 
