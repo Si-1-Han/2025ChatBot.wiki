@@ -24,3 +24,15 @@ Python > Scripts 폴더로 이동한 후 해당 위치에서 cmd를 열어준다
 
 를 입력하면 라이브러리가 설치된다.
 
+해당 라이브러리는 아래의 코드를 입력하면 프로젝트에서 사용할 수 있다.
+
+`import requests`
+
+`from bs4 import BeautifulSoup`
+
+## BeautifulSoup를 활용한 가벼운 웹 크롤링
+
+
+
+
+
