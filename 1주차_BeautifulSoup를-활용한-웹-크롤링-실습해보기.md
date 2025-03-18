@@ -58,3 +58,18 @@ for item in items:
 
 ```
 
+예제 사이트는 쇼핑몰 홈페이지와 유사한 디자인으로 구성되어 있다. 여기서 F12를 눌러서 개발자 도구를 열어 보면, 각각의 영역이 각자의 이름을 가지고 있는 것을 볼 수 있다.
+
+<img src="https://github.com/user-attachments/assets/b96d7903-7d49-46d5-a5e7-4819c8b0dfe7" width="900" height="500">
+
+따라서, 해당 페이지의 상품의 정보를 긁어 오는 코드는 해당 이름을 전수 조사해서 나열하면 되는 것이다.
+
+예를 들어, 상품의 카테고리(노트북, 휴대폰, ...)을 크롤링 하려면 
+
+`category라는 변수에 item.select_one(".product-category").text`
+
+라는 코드를 사용해야 한다.
+
+*.product-category* 라는 이름을 가진 객체들을 하나 가져와 텍스트로 변환한 뒤 category에 저장한다는 것이다.
+
+해당 행동은 `for item in items`로 페이지 전체를 순회할 때까지 반복되므로 모든 카테고리를 가져올 수가 있다.
