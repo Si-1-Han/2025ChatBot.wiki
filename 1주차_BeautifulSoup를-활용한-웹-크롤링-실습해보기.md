@@ -66,10 +66,16 @@ for item in items:
 
 예를 들어, 상품의 카테고리(노트북, 휴대폰, ...)을 크롤링 하려면 
 
-`category라는 변수에 item.select_one(".product-category").text`
+category라는 변수에 `item.select_one(".product-category").text`
 
 라는 코드를 사용해야 한다.
 
 *.product-category* 라는 이름을 가진 객체들을 하나 가져와 텍스트로 변환한 뒤 category에 저장한다는 것이다.
 
 해당 행동은 `for item in items`로 페이지 전체를 순회할 때까지 반복되므로 모든 카테고리를 가져올 수가 있다.
+
+### 출력 결과
+
+![image](https://github.com/user-attachments/assets/9948b3a9-fa36-48ad-a422-a5e1c332451b)
+
+반복문으로 페이지 전체를 순회하며 원하는 객체의 목록을 출력했다.
