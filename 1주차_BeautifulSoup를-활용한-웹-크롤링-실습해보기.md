@@ -127,7 +127,7 @@ header작업으로 컴퓨터는 header 공간에 head(user-agent 데이터)를 �
 
 
 
-
+### 출력 결과
 <img width="757" alt="스크린샷 2025-03-25 오후 5 07 12" src="https://github.com/user-attachments/assets/5990fb1b-9dc2-4c5d-9373-b8d946c6749c" idth="900" height="500"/>
 
 ---
