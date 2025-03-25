@@ -111,7 +111,36 @@ print(res.text)
 `<Response [406]>`은 요청은 했지만 통신에는 실패했다는 의미로    
 위 멜론 사이트를 브라우저 접근이 아닌 기타 코드로 접근한 것으로 인식되어 에러가 뜨는 사실을 알게 되었다.
 
-위 에러를 해결할려면 "headers" 작업이 필요하다
+위 에러를 해결할려면 "headers" 작업이 필요하다.      
+headers 작업은 서버에게 브라우저 접근으로 요청하는 작업을 말한다.    
+
+하는 방식은 사이트 개발자 도구-> networks -> headers 경로로 우측 하단 User-agent 데이터를 입력해줘야한다.      
+  
+<img width="549" alt="스크린샷 2025-03-25 오후 4 50 48" src="https://github.com/user-attachments/assets/d61586b5-2ecb-42a3-ad81-50ee7e24c79a" idth="900" height="500" />          
+   
+ 
+`head = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36'}`     
+위 코드처럼 User-agent 데이터를 입력하기 위해선 **dictionary 자료형**으로 **key값과 vlaue값을 {' ' : ' '}** 구조로 입력해야한다.        
+
+header작업으로 컴퓨터는 header 공간에 head(user-agent 데이터)를 읽어 브라우저로서 요청을 할 수 있게 된다.     
+컴파일을 하게 되면 <Response [200]> 으로 정상적으로 요청이 처리되는 것을 볼 수 있다.    
+
+
+
+
+<img width="757" alt="스크린샷 2025-03-25 오후 5 07 12" src="https://github.com/user-attachments/assets/5990fb1b-9dc2-4c5d-9373-b8d946c6749c" idth="900" height="500"/>
+
+
+
+
+   
+    
+
+
+  
+   
+
+
 
 
 
