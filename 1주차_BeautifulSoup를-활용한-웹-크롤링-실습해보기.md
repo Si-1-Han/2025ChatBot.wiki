@@ -83,3 +83,36 @@ category라는 변수에 `item.select_one(".product-category").text`
 ![image](https://github.com/user-attachments/assets/9948b3a9-fa36-48ad-a422-a5e1c332451b)
 
 반복문으로 페이지 전체를 순회하며 원하는 객체의 목록을 출력했다.
+
+
+
+
+---
+
+작성자 : 유재웅 (작성중)
+
+---
+## 멜론사이트 요청    
+웹 크롤링 실습을 시작하며 간단한 사이트를 요청하는 크롤링을 해보았다.
+실습에 사용한 프로그램은 "jupyter Notebook"을 사용했다.
+
+
+```Python
+import requests as req
+req.get("https://www.melon.com/")
+head = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36'}
+req.get("https://www.melon.com/", headers=head)
+res = req.get("https://www.melon.com/", headers=head)
+print(res.text)
+
+```
+
+`req.get("https://www.melon.com/")`을 컴파일하면 `<Response [406]>` 이라는 에러가 발생하였다.   
+`<Response [406]>`은 요청은 했지만 통신에는 실패했다는 의미로    
+위 멜론 사이트를 브라우저 접근이 아닌 기타 코드로 접근한 것으로 인식되어 에러가 뜨는 사실을 알게 되었다.
+
+위 에러를 해결할려면 "headers" 작업이 필요하다
+
+
+
+
