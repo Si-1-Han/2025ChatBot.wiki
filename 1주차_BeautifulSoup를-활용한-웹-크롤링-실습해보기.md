@@ -135,13 +135,13 @@ header작업으로 컴퓨터는 header 공간에 head(user-agent 데이터)를 �
 
  ### Dictionary 자료형 🔍 
 
-> Dictionary는 단어 그대로 ‘사전’이라는 뜻이다. 즉 "people"이라는 단어에 "사람", "baseball"이라는 단어에 "야구"라는 뜻이 부합되듯이 딕셔너리는 Key와 Value를 한 쌍으로 가지는 자료형이다.   
-> Key가 "baseball"이라면 Value는 "야구"가 될 것이다.
->Dictionary는 리스트나 튜플처럼 순차적으로(sequential) 해당 요솟값을 구하지 않고 Key를 통해 Value를 얻는다. 이것이 바로 딕셔너리의 가장 큰 특징이다. baseball이라는 단어의 뜻을 찾기 위해 사전의 내용을 순차적으로 모두 검색하는 것이 아니라 baseball이라는 단어가 있는 곳만 펼쳐 보는 것이다.   
-> Dictionary 기본 구조 `{Key1: Value1, Key2: Value2, Key3: Value3, ...}`        
-Key와 Value의 쌍 여러 개가 {}로 둘러싸여 있다. 각각의 요소는 Key: Value 형태로 이루어져 있고 쉼표(,)로 구분되어 있다.   
->Dictionary 기본 예시 `dic = {'name': 'pey', 'phone': '010-9999-1234', 'birth': '1118'}`
->
+> * Dictionary는 단어 그대로 ‘사전’이라는 뜻이다. Dictionary는 Key와 Value를 한 쌍으로 가지는 자료형이다.   
+> * Dictionary는 리스트나 튜플처럼 순차적으로(sequential) 해당 요솟값을 구하지 않고 Key를 통해 Value를 얻는다.   
+> * baseball이라는 단어의 뜻을 찾기 위해 사전의 내용을 순차적으로 모두 검색하는 것이 아니라 baseball이라는 단어가 있는 곳만 펼쳐 보는 것이다.      
+> * Dictionary 기본 구조 `{Key1: Value1, Key2: Value2, Key3: Value3, ...}`        
+> * Key와 Value의 쌍 여러 개가 {}로 둘러싸여 있다. 각각의 요소는 Key: Value 형태로 이루어져 있고 쉼표(,)로 구분되어 있다.   
+> * Dictionary 기본 예시 `dic = {'name': 'pey', 'phone': '010-9999-1234', 'birth': '1118'}`
+
 
 
 
