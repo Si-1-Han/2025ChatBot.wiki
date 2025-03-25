@@ -92,10 +92,10 @@ category라는 변수에 `item.select_one(".product-category").text`
 작성자 : 유재웅 
 
 ---
-## 멜론사이트 요청    
+## 멜론사이트 요청 크롤링   
 웹 크롤링 실습을 시작하며 간단한 사이트를 요청하는 크롤링을 해보았다.
 실습에 사용한 프로그램은 "jupyter Notebook"을 사용했다.
-
+---
 
 ```Python
 import requests as req
