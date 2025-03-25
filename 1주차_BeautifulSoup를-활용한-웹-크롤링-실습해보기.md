@@ -89,7 +89,7 @@ category라는 변수에 `item.select_one(".product-category").text`
 
 ---
 
-작성자 : 유재웅 (작성중)
+작성자 : 유재웅 
 
 ---
 ## 멜론사이트 요청    
