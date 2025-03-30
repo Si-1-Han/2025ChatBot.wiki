@@ -4,22 +4,24 @@
 
 이전에 사용했던 BeautifulSoup 라이브러리로 다양한 정보를 크롤링 할 수 있었지만    
 자바스크립트로 동적으로 생성된 정보는 가져올 수 없다는 한계가 있었다.   
-이번 주는 위 한계를 해결하기 위해 동적 크롤링을 할 수 있는 셀리니움 패키지에 대해 공부해보고 실습해보려 한다    
+이번 주는 위 한계를 해결하기 위해 동적 크롤링을 할 수 있는 셀리니움 패키지에 대해 공부해보고 실습해보려 한다      
+공부와 실습은 강의를 기반으로 진행하였다. 
 
 ---
 
-## Selenium 설치 (mac os)
+## Selenium 설치 (mac os)      
+
     
 Selenium 패키지 설치는 Chromedriver를 제어하거나 정보를 얻기 위해 사용하므로 우선 Chromedriver를 설치한 후 진행한다.    
 
 터미널 환경에서      
-1.  `brew install chromedriver`  명렁어 실행  (homebrew 설치가 되있는 전제)       
-2.  ` pip install selenium ` 명령어 실행
+1.  `brew install chromedriver`  **명렁어 실행  (homebrew 설치가 되있는 전제)**       
+2.  ` pip install selenium ` **명령어 실행**
 
 
 <img width="900" alt="스크린샷 2025-03-30 오후 3 29 38" src="https://github.com/user-attachments/assets/e64b7e45-7b7d-434c-8afd-12812382528b" />      
     
-3. Python에서 작동확인     
+**3. Python에서 작동확인**     
 ```
 from selenium import webdriver
 
@@ -29,9 +31,62 @@ print(driver.title)
 driver.quit()    
 ```    
     
-코드가 정상적으로 컴파일 된다면 구글 사이트 열렸다가 잠시 뒤에 꺼지는 걸 확인할 수 있다.   
+코드가 정상적으로 컴파일 된다면 구글 사이트 열렸다가 잠시 뒤에 꺼지는 걸 확인할 수 있다.    
+  
+윈도우나 기타 OS 설치는 아래 링크를 참고    
+[Selenium 설치가이드](https://pointer81.tistory.com/entry/Selenium-%EC%8B%A4%ED%96%89%EC%9D%84-%EC%9C%84%ED%95%9C-ChromeDriver-%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C)   
 
----   
+---      
+## Selennium과 BeautifulSoup 차이    
+  
+네이버 카페의 페이지 크롤링으로 두 방식의 차이점을 확인해보려고 한다.        
+
+**1. 페이지 소스 확인**
+```     
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="https://ca-fe.pstatic.net/web-section/favicon.ico"><title>네이버 카페</title><link href="https://ca-fe.pstatic.net/web-section/css/app.a16bf16e.css" rel="stylesheet"></head><body><noscript><strong>We're sorry but web-pc doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="app"></div><script src="https://ca-fe.pstatic.net/web-section/js/chunk-vendors.27a7235e.js"></script><script src="https://ca-fe.pstatic.net/web-section/js/app.8f889c44.js"></script></body></html>         
+```     
+[네이버 카페 ](https://section.cafe.naver.com/ca-fe/home)에서 페이지 소스를 확인하자 전부 자바스크립트 형식인 것을 확인할 수 있다.     
+    
+**2. BeautifulSoup(+request)**.    
+
+코드
+```  
+import requests
+from bs4 import BeautifulSoup
+
+url = "https://section.cafe.naver.com/ca-fe/"
+
+req = requests.get(url)
+
+html = req.text
+print(html)     
+```          
+결과       
+
+<img width="1590" alt="스크린샷 2025-03-30 오후 4 02 16" src="https://github.com/user-attachments/assets/4c74752c-696a-40a1-bd59-46bc333428a0" />
+
+   
+페이지 소스에 있던 소스 텍스트만 그대로 크롤링됨    
+   
+**3. Selenium**
+```     
+from selenium import webdriver
+import time
+url = "https://section.cafe.naver.com/ca-fe/"
+
+driver = webdriver.Chrome()
+driver.get(url)
+html = driver.page_source
+time.sleep(3)
+
+print(html)  
+```        
+ * JavaScript로 동적 로드는 페이지를 로드한 후 데이터를 출력하므로 `time.sleep()` 으로 대기를 설정해주는 것이 좋음
+
+
+
+   
+
 
 
 
