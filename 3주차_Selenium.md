@@ -8,4 +8,12 @@
 
 ---
 
-## 셀리니움 설치 (mac os)
+## Selenium 설치 (mac os)
+    
+Selenium 패키지는 Chromedriver를 제어하거나 정보를 얻기 위해 사용하므로 우선 Chromedriver를 설치해야한다.      
+
+터미널 환경에서      
+  
+
+
+
