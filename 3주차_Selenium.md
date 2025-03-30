@@ -10,10 +10,29 @@
 
 ## Selenium 설치 (mac os)
     
-Selenium 패키지는 Chromedriver를 제어하거나 정보를 얻기 위해 사용하므로 우선 Chromedriver를 설치해야한다.      
+Selenium 패키지 설치는 Chromedriver를 제어하거나 정보를 얻기 위해 사용하므로 우선 Chromedriver를 설치한 후 진행한다.    
 
 터미널 환경에서      
-  
+1.  `brew install chromedriver`  명렁어 실행  (homebrew 설치가 되있는 전제)       
+2.  ` pip install selenium ` 명령어 실행
+
+
+<img width="900" alt="스크린샷 2025-03-30 오후 3 29 38" src="https://github.com/user-attachments/assets/e64b7e45-7b7d-434c-8afd-12812382528b" />      
+    
+3. Python에서 작동확인     
+```
+from selenium import webdriver
+
+driver = webdriver.Chrome()
+driver.get("http://www.google.com")
+print(driver.title)
+driver.quit()    
+```    
+    
+코드가 정상적으로 컴파일 된다면 구글 사이트 열렸다가 잠시 뒤에 꺼지는 걸 확인할 수 있다.   
+
+---   
+
 
 
 
