@@ -91,7 +91,7 @@ print(html)
 ## Selenium을 활용한 네이버 뉴스탭 크롤링 실습     
 Selenium과 BeautifulSoup을 활용하여 원하는 주제의 키워드를 검색하여 관련 최신 뉴스들을 크롤링하는 실습을 해보려 한다     
 
-**<Code>**     
+**<코드>**  
 
 ```    
 from bs4 import BeautifulSoup
