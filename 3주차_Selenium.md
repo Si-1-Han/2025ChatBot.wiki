@@ -134,15 +134,17 @@ for area in items:
         rank_num += 1
 
 driver.quit()
-   
-```   
+    
+```       
+ 
      
 **<결과>**
 
 
 <img width="1300" alt="스크린샷 2025-03-31 오전 9 56 09" src="https://github.com/user-attachments/assets/1ce9e8f1-bb21-416f-b100-0e0915e3f364" />
 
-   
+           
+
 
 
 
