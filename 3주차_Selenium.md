@@ -146,9 +146,9 @@ driver.quit()
 
 **<결과>**
 
-
-<img width="1300" alt="스크린샷 2025-03-31 오전 9 56 09" src="https://github.com/user-attachments/assets/1ce9e8f1-bb21-416f-b100-0e0915e3f364" />
           
+<img width="1500" alt="스크린샷 2025-03-31 오전 10 58 56" src="https://github.com/user-attachments/assets/a4c44c8c-f578-433d-b63b-ca4e00099dd3" />
+
 코스피 관련 뉴스기사를 확인하고 싶어 인풋에 키워드를 입력했더니 관련 최신 뉴스가 크롤링되는 것을 확인할 수 있었다.      
     
 
