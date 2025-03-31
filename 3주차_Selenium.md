@@ -88,10 +88,59 @@ print(html)
     
 ---     
    
-## Selenium을 활용한 네이버 뷰탭 크롤링 실습.   
+## Selenium을 활용한 네이버 뉴스탭 크롤링 실습     
+Selenium과 BeautifulSoup을 활용하여 원하는 주제의 키워드를 검색하여 관련 최신 뉴스들을 크롤링하는 실습을 해보려 한다     
+
+**<Code>**     
+
+```    
+from bs4 import BeautifulSoup
+from selenium import webdriver
+import time
+
+base_url = "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query="
+keyword = input("검색어를 입력하세요 : ")
+url = base_url + keyword
+print("검색 URL:", url)
 
 
+driver = webdriver.Chrome()
+driver.get(url)
+time.sleep(3)
 
+
+for i in range(3):  
+    driver.execute_script("window.scrollTo(0, document.body.scrollHeight)")
+    time.sleep(2)
+
+html = driver.page_source
+soup = BeautifulSoup(html, "html.parser")
+items = soup.select(".api_ani_send")
+
+rank_num = 1
+for area in items:
+    ad = area.select_one(".link_ad")  
+    if ad:
+        continue
+
+    title_tag = area.select_one(".news_tit")
+    press_tag = area.select_one(".info_group a")
+
+    if title_tag and press_tag:
+        print(f"\n<<< {rank_num}위 >>>")
+        print("언론사:", press_tag.text)
+        print("제목:", title_tag.text)
+        print("링크:", title_tag['href'])
+        rank_num += 1
+
+driver.quit()
+   
+```   
+     
+**<결과>**
+
+
+<img width="1300" alt="스크린샷 2025-03-31 오전 9 56 09" src="https://github.com/user-attachments/assets/1ce9e8f1-bb21-416f-b100-0e0915e3f364" />
 
    
 
