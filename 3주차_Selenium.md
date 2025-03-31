@@ -21,7 +21,7 @@ Selenium 패키지 설치는 Chromedriver를 제어하거나 정보를 얻기 �
 <img width="900" alt="스크린샷 2025-03-30 오후 3 29 38" src="https://github.com/user-attachments/assets/e64b7e45-7b7d-434c-8afd-12812382528b" />      
     
 **3. Python에서 작동확인**     
-```
+```python
 from selenium import webdriver
 
 driver = webdriver.Chrome()
@@ -49,7 +49,7 @@ driver.quit()
 **2. BeautifulSoup(+request)**.    
 
 코드
-```  
+```python  
 import requests
 from bs4 import BeautifulSoup
 
@@ -68,7 +68,7 @@ print(html)
 페이지 소스에 있던 소스 텍스트만 그대로 크롤링됨    
    
 **3. Selenium**
-```     
+```python     
 from selenium import webdriver
 import time
 url = "https://section.cafe.naver.com/ca-fe/"
@@ -93,7 +93,8 @@ Selenium과 BeautifulSoup을 활용하여 원하는 주제의 키워드를 검�
 
 **<코드>**  
 
-```    
+```python
+    
 from bs4 import BeautifulSoup
 from selenium import webdriver
 import time
@@ -135,15 +136,26 @@ for area in items:
 
 driver.quit()
     
-```       
+```      
  
      
 **<결과>**
 
 
 <img width="1300" alt="스크린샷 2025-03-31 오전 9 56 09" src="https://github.com/user-attachments/assets/1ce9e8f1-bb21-416f-b100-0e0915e3f364" />
+       
+    
 
-           
+ ---  
+    
+          
+**새로 알게 된 메서드🔍**          
+* `execute_script`는 자바스크립트를 실행시킬 수 있도록 해주는 메서드            
+* `window.scrollTo(x,y)`브라우저 창을 (x, y) 위치로 스크롤,      
+  `document.body.scrollHeight`는 현재 문서의 전체 높이를 의미(위 코드에선 x좌표가 0이므로 화면 맨 아래로 스크롤을 의미)
+     
+     
+   
 
 
 
