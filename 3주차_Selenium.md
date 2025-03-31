@@ -82,7 +82,15 @@ print(html)
 ```        
  * JavaScript로 동적 로드는 페이지를 로드한 후 데이터를 출력하므로 `time.sleep()` 으로 대기를 설정해주는 것이 좋음
      
-둘 다 출력이 똑같은 변수 발생 하...
+<img width="1590" alt="스크린샷 2025-03-31 오전 9 22 15" src="https://github.com/user-attachments/assets/2a6d0a83-0a27-4573-b7aa-e227c2f1afb2" />    
+페이지 소스에서 보이지 않았던 여러 데이터들이 출력되는 것을 확인
+       
+    
+---     
+   
+## Selenium을 활용한 네이버 뷰탭 크롤링 실습.   
+
+
 
 
    
