@@ -89,9 +89,9 @@ print(html)
 ---     
    
 ## Selenium을 활용한 네이버 뉴스탭 크롤링 실습     
-Selenium과 BeautifulSoup을 활용하여 원하는 주제의 키워드를 검색하여 관련 최신 뉴스들을 크롤링하는 실습을 해보려 한다     
+Selenium과 BeautifulSoup을 활용하여 원하는 주제의 키워드를 검색하여 관련 최신 뉴스들을 크롤링하는 실습을 해보려 한다        
 
-**<코드>**  
+**<코드>**          
 
 ```python
     
@@ -136,23 +136,32 @@ for area in items:
 
 driver.quit()
     
-```      
- 
-     
+```          
+**<코드 작동 구조>**    
+1. `from bs4 ~ ~ .soupselect()` : 기본적인 페이지 소스 불러오기 작업 및 뉴스 블럭처리 .    
+2. `rank_num = 1 for area in items:`. : 뉴스 기사 반복 처리    
+3. `ad = area.select_one(".link_ad") if ad:  continue` : 광고 필터링    
+4. `title_tag = area.select_one(".news_tit") press_tag = area.select_one(".info_group a") `: <a>태그에 있는 데이터(뉴스) 추출       
+5. `if title_tag and press_tag: ~ rankn_num+=1` : 위 두 정보가 모두 존재할 때 데이터(뉴스) 출력  
+
 **<결과>**
 
 
 <img width="1300" alt="스크린샷 2025-03-31 오전 9 56 09" src="https://github.com/user-attachments/assets/1ce9e8f1-bb21-416f-b100-0e0915e3f364" />
-       
+          
+코스피 관련 뉴스기사를 확인하고 싶어 인풋에 키워드를 입력했더니 관련 최신 뉴스가 크롤링되는 것을 확인할 수 있었다.      
     
 
  ---  
     
           
-**새로 알게 된 메서드🔍**          
+**새로 알게된 메서드🔍**          
 * `execute_script`는 자바스크립트를 실행시킬 수 있도록 해주는 메서드            
 * `window.scrollTo(x,y)`브라우저 창을 (x, y) 위치로 스크롤,      
-  `document.body.scrollHeight`는 현재 문서의 전체 높이를 의미(위 코드에선 x좌표가 0이므로 화면 맨 아래로 스크롤을 의미)
+  `document.body.scrollHeight`는 현재 문서의 전체 높이를 의미(위 코드에선 x좌표가 0이므로 화면 맨 아래로 스크롤을 의미)    
+
+
+
      
      
    
