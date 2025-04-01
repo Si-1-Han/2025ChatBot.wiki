@@ -160,6 +160,11 @@ driver.quit()
 * `window.scrollTo(x,y)`브라우저 창을 (x, y) 위치로 스크롤,      
   `document.body.scrollHeight`는 현재 문서의 전체 높이를 의미(위 코드에선 x좌표가 0이므로 화면 맨 아래로 스크롤을 의미)    
 
+## 다음주에 할 일
+* 피그마를 활용해서 웹 디자인 및 기능 기획
+
+
+
 
 
      
