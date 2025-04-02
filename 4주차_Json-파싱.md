@@ -107,12 +107,14 @@ if res.status_code == 200:
    
     soup = BeautifulSoup(html_content, "html.parser")
     news_items = soup.select(".news_wrap.api_ani_send")    
-```
+```     
+  
+이후 위와 같은 코드와 정상적인 출력 결과를 확인할 수 있음
  
 ---  
 
 ## 한계점     
-지난주에 Selenium으로 뉴스 탭을 크롤링 했던 것을 Json 파싱을 활용하여 해봤다.   
-하지만 사이트 API 구조가 html 문자열 구조를 포함하고 있으면 결국 다시 JSON 내부의 html 데이터를 BeautifulSoup으로 다시 파싱해야 된다는 점을 알게 되었다.        
- 
+지난주에 Selenium으로 뉴스 탭을 크롤링 했던 것을 Json 파싱을 활용하여 해봤다
+하지만 사이트 API 구조가 html 문자열 구조를 포함하고 있으면 결국 다시 JSON 내부의 html 데이터를 BeautifulSoup으로 다시 파싱해야 된다는 점을 알게 되었다.      
+네이버의 경우 보안과 여러 이유 등으로 순수 JSON API를 제공하지 않고 있기 때문에 이번 실습에선 유지보수가 조금 간편해졌을 뿐 다른 순수 JSON의 장점을 확실하게 살리지 못했다.
 
