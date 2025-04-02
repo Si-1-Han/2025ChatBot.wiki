@@ -109,3 +109,10 @@ if res.status_code == 200:
     news_items = soup.select(".news_wrap.api_ani_send")    
 ```
  
+---  
+
+## 한계점     
+지난주에 Selenium으로 뉴스 탭을 크롤링 했던 것을 Json 파싱을 활용하여 해봤다.   
+하지만 사이트 API 구조가 html 문자열 구조를 포함하고 있으면 결국 다시 JSON 내부의 html 데이터를 BeautifulSoup으로 다시 파싱해야 된다는 점을 알게 되었다.        
+ 
+
