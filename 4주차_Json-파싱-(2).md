@@ -154,7 +154,6 @@ for movie in movie_list:
    
 <img width="700" alt="스크린샷 2025-04-04 오후 4 15 53" src="https://github.com/user-attachments/assets/e1d307be-95d8-4d23-9b8a-102ecf604216" />    
     
-이 이상은 못하겠다 뇌 터질듯
 
        
 
