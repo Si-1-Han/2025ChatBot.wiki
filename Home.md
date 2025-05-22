@@ -37,6 +37,9 @@
 * 웹 페이지에서 필요한 정보를 크롤링합니다.
 * 수집된 데이터를 처리하고 분석합니다.
 * 사용자가 입력한 질문에 대해 정확한 정보를 제공합니다.
+<br><br>
+![image](https://github.com/user-attachments/assets/bc0967ae-7cd1-48d2-8daf-f3a84ebc27d9)
+
 
 
 
